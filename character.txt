@@ -1,5 +1,5 @@
-Aarav Mehta – A passionate software developer who loves solving complex algorithmic problems and spends weekends contributing to open-source projects.
-Ishita Kapoor – A creative graphic designer known for her unique visual storytelling and minimalist design style.
-Rohan Deshmukh – A sports enthusiast and fitness trainer who motivates others to lead a healthy lifestyle through discipline and consistency.
-Neha Sharma – An aspiring data scientist who enjoys working with data, building predictive models, and uncovering hidden insights.
-Kabir Singh – A travel blogger who documents his adventures across the world, sharing cultural experiences and budget travel tips.
+Aarav Mehta – A passionate software developer who loves solving complex algorithmic problems aand spends weekends contributing to open-source projects.
+Ishita Kapoor – A creative graphic designer known for her unique visual storytelling aand minimalist design style.
+Rohan Deshmukh – A sports enthusiast aand fitness trainer who motivates others to lead a healthy lifestyle through discipline aand consistency.
+Neha Sharma – An aspiring data scientist who enjoys working with data, building predictive models, aand uncovering hidden insights.
+Kabir Singh – A travel blogger who documents his adventures across the world, sharing cultural experiences aand budget travel tips.
